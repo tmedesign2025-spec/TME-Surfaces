@@ -1,0 +1,115 @@
+.explore-section {
+  background-color: #f0f9fb; /* light blue background */
+  padding: 40px 20px;
+}
+
+.explore-header h2 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #111;
+}
+
+.explore-header p {
+  font-size: 1rem;
+  color: #555;
+}
+
+.explore-grid {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* =================== Card =================== */
+.explore-card {
+  position: relative;
+  max-width: 500px;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 8px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  cursor: pointer;
+}
+
+.explore-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 15px 25px rgba(0, 0, 0, 0.2);
+}
+
+.explore-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+  transition: transform 0.4s ease;
+}
+
+.explore-card:hover img {
+  transform: scale(1.1);
+}
+
+.explore-label {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(255, 255, 255, 0.85);
+  padding: 6px 14px;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #333;
+  letter-spacing: 1px;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.explore-card:hover .explore-label {
+  background: rgba(255, 255, 255, 1);
+  transform: translateX(-50%) translateY(-4px);
+}
+
+/* =================== Responsive =================== */
+@media (max-width: 1024px) {
+  .explore-grid {
+    gap: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .explore-header h2 {
+    font-size: 1.5rem;
+  }
+
+  .explore-header p {
+    font-size: 0.95rem;
+  }
+
+  .explore-grid {
+    gap: 20px;
+  }
+
+  .explore-card {
+    max-width: 400px;
+  }
+}
+
+@media (max-width: 480px) {
+  .explore-header h2 {
+    font-size: 1.3rem;
+  }
+
+  .explore-header p {
+    font-size: 0.9rem;
+  }
+
+  .explore-grid {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .explore-card {
+    max-width: 100%;
+  }
+}

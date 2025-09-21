@@ -1,0 +1,354 @@
+.tiles-spec-container {
+  font-family: "Arial", sans-serif;
+  color: #333;
+}
+
+/* =================== Banner =================== */
+.tiles-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  background: black;
+  padding: 0 20px;
+  overflow: hidden;
+  flex-wrap: wrap; /* allow wrapping on smaller screens */
+}
+
+.tiles-banner h1 {
+  color: white;
+  font-size: 36px;
+  font-weight: 500;
+  letter-spacing: 3px;
+  text-align: center;
+  margin: 0 auto;
+  z-index: 2;
+  transition: transform 0.3s ease;
+}
+
+.banner-image {
+  width: 250px;
+  height: 120px;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  transition: transform 0.5s ease;
+}
+
+.banner-image:hover {
+  transform: scale(1.05) rotate(2deg);
+}
+
+.banner-image.left {
+  margin-left: -20px;
+  clip-path: polygon(0 100%, 100% 100%, 0 0);
+}
+
+.banner-image.right {
+  margin-right: -20px;
+  clip-path: polygon(100% 0, 100% 100%, 0 100%);
+}
+
+/* =================== Content =================== */
+.tiles-content {
+  padding: 40px 60px;
+  background: #fff;
+  margin-top: 20px; /* spacing from banner */
+}
+
+/* Header */
+.tiles-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.tiles-header h2 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.tiles-header p {
+  font-size: 15px;
+  line-height: 1.5;
+  max-width: 600px;
+  color: #666;
+}
+
+/* =================== Share Links =================== */
+.share-links {
+  display: flex;
+  align-items: center;
+  gap: 12px; 
+  font-size: 14px;
+  color: #444;
+  margin-top: 10px;
+}
+
+.share-links span {
+  font-weight: 500;
+}
+
+.share-links a {
+  color: #444; 
+  font-size: 16px;
+  transition: color 0.3s, transform 0.3s;
+}
+
+.share-links a:hover {
+  color: #000; 
+  transform: scale(1.2); 
+}
+
+.share-links i {
+  pointer-events: none; 
+}
+
+/* =================== Body =================== */
+.tiles-body {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* Left side */
+.tiles-images {
+  flex: 2;
+}
+
+.main-image {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.main-image img {
+  width: 100%;
+  height: 391px;
+  border: 1px solid #ddd;
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.main-image img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.image-label {
+  position: absolute;
+  bottom: 8px;
+  left: 8px;
+  background: rgba(255, 255, 255, 0.8);
+  font-size: 13px;
+  padding: 3px 8px;
+  font-weight: 500;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.main-image:hover .image-label {
+  transform: translateY(-4px);
+  background: rgba(255,255,255,1);
+}
+
+.small-images {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.small-images img {
+  width: calc(50% - 8px);
+  border: 1px solid #ddd;
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.small-images img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+/* Right side */
+.tiles-spec {
+  flex: 1;
+  transition: transform 0.3s ease;
+}
+
+.tiles-spec:hover {
+  transform: translateY(-3px);
+}
+
+/* =================== Color palette =================== */
+.color-palette {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+  padding: 40px 20px; 
+  flex-wrap: wrap;
+}
+
+.color-item {
+  text-align: center;
+  padding: 10px;
+  transition: transform 0.3s ease;
+}
+
+.color-item:hover {
+  transform: scale(1.1);
+}
+
+.color-circle {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  margin: 0 auto 8px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.color-circle.black {
+  background: #000;
+}
+
+.color-circle.gray {
+  background: #bbb;
+}
+
+.color-circle.light-black {
+  background: #444;
+}
+
+.color-item:hover .color-circle {
+  transform: scale(1.2);
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+.color-item p {
+  font-size: 13px;
+  color: #333;
+}
+
+.color-item span {
+  font-size: 12px;
+  color: #777;
+}
+
+/* =================== Spec Box =================== */
+.spec-box {
+  border: 1px solid #ddd;
+  padding: 15px;
+  margin-top: 20px;
+  transition: transform 0.3s ease;
+}
+
+.spec-box:hover {
+  transform: translateY(-3px);
+}
+
+.spec-box h1 {
+  font-weight: 600;
+}
+
+.spec-box ul {
+  list-style: none;
+  padding: 15px 0 0 0;
+  margin: 0;
+}
+
+.spec-box li {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  margin-bottom: 8px;
+  font-size: 14px;
+  padding: 2px 0;
+}
+
+.spec-box li span {
+  display: inline-block;
+  font-weight: 600;
+  width: 150px;
+  flex-shrink: 0;
+}
+
+/* =================== Responsive =================== */
+@media (max-width: 1024px) {
+  .tiles-body {
+    flex-direction: column;
+  }
+
+  .tiles-images, .tiles-spec {
+    flex: 1 1 100%;
+  }
+
+  .tiles-content {
+    padding: 30px 20px;
+  }
+
+  .color-palette {
+    flex-direction: column;
+    padding: 20px 10px;
+  }
+
+  .color-item {
+    margin-bottom: 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  .tiles-banner h1 {
+    font-size: 28px;
+  }
+
+  .main-image img {
+    height: 250px;
+  }
+
+  .small-images img {
+    width: 100%;
+  }
+
+  .color-circle {
+    width: 70px;
+    height: 70px;
+  }
+
+  .tiles-content {
+    padding: 20px 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .tiles-banner {
+    flex-direction: column;
+    height: auto;
+    padding: 10px;
+  }
+
+  .tiles-banner h1 {
+    margin: 10px 0;
+    font-size: 24px;
+  }
+
+  .share-links {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .color-palette {
+    padding: 15px 5px;
+  }
+
+  .tiles-content {
+    margin-top: 10px;
+  }
+
+  .small-images {
+    flex-direction: column;
+  }
+
+  .small-images img {
+    width: 100%;
+  }
+}
